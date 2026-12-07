@@ -1,4 +1,3 @@
-/* Global Responsive Layout Setup */
 * {
     box-sizing: border-box;
 }
@@ -10,88 +9,78 @@ body {
     flex-direction: column;
 }
 
-/* Center tag override so flex children scale naturally */
-center {
+.home-main {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     flex: 1 1 auto;
     width: 100%;
-    padding: 20px;
+    padding: 30px 20px 50px;
 }
 
-/* Navigation Bar Color and Design */
 .navbar { 
-    background-color: #220e38;                             /* Gives the background color to the bar */
-    width: 100%;                                             /* Width of the navigation bar */
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);              /* Adds shadow to the bar */
+    background-color: #220e38;
+    width: 100%;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
     display: flex;
     flex: 0 0 auto;
 } 
 
-/* Design for the Navigation List */
 .nav-list { 
-    display: flex;                                           /* Flex container for nav items */       
-    flex-direction: row;                                     /* Horizontal layout */
-    flex-wrap: wrap;                                         /* Allows links to wrap on very small screens */
-    justify-content: flex-start;                             /* Aligns flex items at the beginning */
-    align-items: center;                                     /* Centers the items */
-    list-style-type: none;                                   /* Removes the default marker */
-    margin: 0;                                               /* Removes the default margin */
-    padding: 0;                                              /* Removes the default padding */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
     width: 100%;
 }
 
 .nav-item {
-    flex: 0 1 auto;                                          /* Allows nav items to shrink on small screens */
+    flex: 0 1 auto;
 }
 
-/* Navigation Links Design */
 .nav-link {  
-    display: block;                                          /* Block-level element */           
-    padding: 14px 20px;                                      /* Padding inside of the link */ 
-    color: #94A3B8;                                          /* Color of the text */
-    text-decoration: none;                                   /* Removes the underline */
-    font-family: 'Segoe UI', sans-serif;                     /* Font used for the text */
-    font-size: clamp(13px, 1.5vw, 15px);                     /* Fluid font scaling */
-    font-weight: 600;                                        /* Thickness of the font */
-    transition: background-color 0.3s ease, color 0.3s ease; /* Transition effect */
+    display: block;
+    padding: 14px 20px;
+    color: #94A3B8;
+    text-decoration: none;
+    font-family: 'Segoe UI', sans-serif;
+    font-size: clamp(13px, 1.5vw, 15px);
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-/* Changes the Navigation Link when it is active */
 .nav-link:link { 
-    color: #94A3B8;                                          /* Color of the text when the link is active */
+    color: #94A3B8;
 }
 
-/* Changes the color when the user is on the specific page */
 .nav-link:visited { 
-    color: #64748B;                                          /* Color of the text when user is on the page */
+    color: #64748B;
 } 
 
-/* Navigation Links color when hovered on */
 .nav-link:hover { 
-    background-color: #611f6e;                               /* Color of the background when hovered on */
-    color: #E2E8F0;                                          /* Color of the text when hovered on */
+    background-color: #611f6e;
+    color: #E2E8F0;
 } 
 
-/* Navigation Links color when focused on */
 .nav-link:focus { 
-    outline: 3px solid #60159c;                              /* Gives outline on link when focused on */
+    outline: 3px solid #60159c;
     outline-offset: -3px; 
-    background-color: #8420b3;                               /* Color of the background when focused on */
+    background-color: #8420b3;
 } 
 
-/* Gives design to link when active */
 .nav-link:active { 
-    background-color: #0B0F19;                               /* Color of the background when active */
-    transform: translateY(1px);                              /* Gives an effect when clicked */
+    background-color: #0B0F19;
+    transform: translateY(1px);
 } 
 
-/* Gives design when the link is active and the user is on the page */
 .nav-link.active { 
-    background-color: #220e38;                               /* Color of the background when the user is active there */
-    border-bottom: 4px solid #42167c;                        /* Gives a line under the page when active */
+    background-color: #220e38;
+    border-bottom: 4px solid #42167c;
 }  
 
 .container { 
@@ -134,7 +123,6 @@ center {
     background-color: lightyellow;
 }
 
-/* Responsive Footer */
 .footer {
     background-color: #e8f5e9; 
     color: #220e38;        
@@ -148,7 +136,7 @@ center {
 
 .footer-content {
     display: flex;
-    flex-wrap: wrap;                                         /* Stacks columns automatically on small screens */
+    flex-wrap: wrap;
     justify-content: space-around;
     align-items: center;
     gap: 20px;
@@ -157,7 +145,7 @@ center {
 }
 
 .footer-text {
-    flex: 1 1 280px;                                         /* Grows on large screens, shrinks/wraps on small screens */
+    flex: 1 1 280px;
     text-align: left;
 }
 
@@ -167,7 +155,7 @@ center {
 }
 
 .footer-social {
-    flex: 1 1 220px;                                         /* Grows on large screens, shrinks/wraps on small screens */
+    flex: 1 1 220px;
     text-align: center;
 }
 
@@ -198,7 +186,6 @@ center {
     width: 100%;
 }
 
-/* Carousel */
 .carousel {
     max-width: 800px;
     width: 100%;
@@ -265,43 +252,165 @@ center {
 
 .dot.active { background: #1F3864; }
 
-/* Responsive About Box */
 .about-box {
     display: flex;
     flex-direction: column;
     align-items: center;
-    flex: 0 1 auto;                                          /* Shrinks on small viewports, scales up to max-width */
-    width: min(92%, 680px);                                  /* Fluid width: 92% on small screens, up to 680px on large */
-    margin: 20px auto;
-    padding: clamp(16px, 4vw, 32px);                         /* Padding shrinks/grows with viewport */
+    text-align: center;
+    flex: 0 1 auto;
+    width: min(92%, 680px);
+    margin: 10px auto 24px;
+    padding: clamp(16px, 4vw, 32px);
     background-color: #ffffff;
     border: 1px solid #611f6e;
     border-radius: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     font-family: system-ui, -apple-system, sans-serif;
     color: #333333;
     line-height: 1.6;
 }
 
 .about-box img:not(.bg-img) {
-    max-width: 100%;                                         /* Ensures Wave.gif shrinks if viewport is smaller than 240px */
+    max-width: 100%;
     height: auto;
 }
 
 .about-box h2 {
     margin-top: 12px;
     margin-bottom: 12px;
-    font-size: clamp(1.15rem, 2.5vw, 1.6rem);                /* Heading scales smoothly with screen width */
+    font-size: clamp(1.15rem, 2.5vw, 1.6rem);
     color: #260433;
 }
 
 .about-box p {
     margin-bottom: 0;
-    font-size: clamp(0.9rem, 1.5vw, 1.05rem);                /* Body text scales smoothly with screen width */
+    font-size: clamp(0.9rem, 1.5vw, 1.05rem);
     font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Hero & Background Images */
+.home-showcase {
+    width: min(92%, 680px);
+    background-color: rgba(255, 255, 255, 0.96);
+    border: 1px solid #611f6e;
+    border-radius: 10px;
+    padding: clamp(18px, 4vw, 28px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+.showcase-section {
+    margin-bottom: 24px;
+}
+
+.showcase-section:last-child {
+    margin-bottom: 0;
+}
+
+.section-header-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border-bottom: 2px solid #e2d4f0;
+    padding-bottom: 8px;
+    margin-bottom: 14px;
+}
+
+.section-header-row .section-heading {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.section-heading {
+    font-size: clamp(1.1rem, 2.2vw, 1.35rem);
+    color: #260433;
+    margin: 0 0 14px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #e2d4f0;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    background-color: #f8f5fc;
+    color: #220e38;
+    border: 1px solid #cbb2e0;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-pill:hover {
+    background-color: #ede2f7;
+    transform: translateY(-1px);
+}
+
+.portfolio-btn {
+    display: inline-block;
+    background-color: #220e38;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.portfolio-btn:hover {
+    background-color: #611f6e;
+}
+
+.featured-card {
+    display: block;
+    text-decoration: none;
+    background-color: #ffffff;
+    border: 1px solid #d8c6e8;
+    border-top: 4px solid #220e38;
+    border-radius: 8px;
+    padding: 18px 20px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.featured-card:hover {
+    transform: translateY(-2px);
+    border-top-color: #611f6e;
+    box-shadow: 0 6px 14px rgba(34, 14, 56, 0.14);
+}
+
+.featured-card h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    color: #260433;
+}
+
+.featured-card p {
+    margin: 0 0 12px 0;
+    font-size: 0.92rem;
+    color: #4a4a4a;
+    line-height: 1.5;
+}
+
+.tech-tag {
+    display: inline-block;
+    background-color: #f2eaf9;
+    color: #220e38;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 4px;
+}
+
 .hero-container {
     position: relative;
     height: auto;
@@ -309,7 +418,7 @@ center {
 }
 
 .bg-img {
-    position: fixed;                                         /* Keeps background image spanning the viewport cleanly */
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
@@ -333,4 +442,65 @@ center {
 .sit {
     height: 50px;
     width: 50px;
+}.skill-pill {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 16px;
+    background-color: #f8f5fc;
+    color: #220e38;
+    border: 1px solid #cbb2e0;
+    border-radius: 999px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: default;
+    outline: none;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-pill:hover,
+.skill-pill:focus {
+    background-color: #ede2f7;
+    transform: translateY(-1px);
+    z-index: 10;
+}
+
+.skill-pill::after {
+    content: attr(data-level);
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    background-color: #220e38;
+    color: #ffffff;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+    padding: 5px 10px;
+    border-radius: 6px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.skill-pill::before {
+    content: "";
+    position: absolute;
+    bottom: calc(100% + 2px);
+    left: 50%;
+    transform: translateX(-50%) translateY(4px);
+    border: 6px solid transparent;
+    border-top-color: #220e38;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.skill-pill:hover::after,
+.skill-pill:focus::after,
+.skill-pill:hover::before,
+.skill-pill:focus::before {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
 }
