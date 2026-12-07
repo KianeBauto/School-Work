@@ -5,52 +5,83 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home Page</title>  
     <link rel="stylesheet" href="Menu.css">
-    </head>
+</head>
+<body>
 
-    <body>
+    <nav class="navbar" role="navigation" aria-label="Main Navigation"> 
+        <ul class="nav-list"> 
+            <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li> 
+            <li class="nav-item"><a class="nav-link" href="About.html">About</a></li> 
+            <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li> 
+            <li class="nav-item"><a class="nav-link" href="PortfolioGrid.html">Portfolio</a></li> 
+            <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li> 
+        </ul> 
+    </nav>
 
-        <nav class="navbar" role="navigation" aria-label="Main Navigation"> 
-    <ul class="nav-list"> 
-    <li class="nav-item"><a class="nav-link active" href="Home.html">Home</a></li> 
-    <li class="nav-item"><a class="nav-link" href="About.html">About</a></li> 
-    <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li> 
-    <li class="nav-item"><a class="nav-link" href="PortfolioGrid.html">Portfolio</a></li> 
-    <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li> 
-    </ul> 
-        </nav>
-        <center>
+    <main class="home-main">
+        <img src="Oneshot.png" alt="" class="bg-img">
 
+        <div class="about-box">
+            <img src="Wave.gif" alt="Hi" style="width: 240px; height: 100px;">
+            <h2>Hello Goodmorning/Good Afternoon/Goodnight!</h2>
+            <p>
+                Welcome to my very own landing page for our programming subject.<br>
+                Here you will see things like information about me, my gallery, my very own portfolio which contains my work, my own contact incase you need/want to inform me about something.
+            </p>
+        </div>
 
+        <div class="home-showcase">
+            <section class="showcase-section">
+                <h2 class="section-heading">Programming Languages</h2>
+                <div class="skills-list">
+                    <span class="skill-pill" tabindex="0" data-level="Learning">HTML</span>
+                    <span class="skill-pill" tabindex="0" data-level="Learning">CSS</span>
+                    <span class="skill-pill" tabindex="0" data-level="Learning">JavaScript</span>
+                    <span class="skill-pill" tabindex="0" data-level="Learning">LuaU</span>
 
-</style>
-                <div class="about-box">
-                <img src="Oneshot.png" alt="" class="bg-img">
-                <img src="Wave.gif" alt="Hi" style="width: 240; height: 100px;justify-content: left;">
-                <h2>Hello Goodmorning/Good Afternoon/Goodnight!</h2>
-                <p> Welcome to my very own landing page for our programming subject.<br> Here you will see things like information about me, my gallery, my very own portfolio which contains my work, my own contact incase you need/want to inform me about something.</p>
-                
+                </div>
+            </section>
+
+            <section class="showcase-section">
+                <div class="section-header-row">
+                    <h2 class="section-heading">Practiced Projects</h2>
+                    <a href="PortfolioGrid.html" class="portfolio-btn">Explore My Portfolio &rarr;</a>
+                </div>
+
+                <a href="PortfolioGrid.html" class="featured-card">
+                    <h3>My Featured Project</h3>
+                    <p>Click here to view my featured work and explore all projects inside my portfolio grid.</p>
+                    <span class="tech-tag">HTML / CSS / JavaScript</span>
+                </a>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-text">
+                <h3>Stay Connected!</h3>
+                <p>
+                    "Welcome to my website page!,<br>
+                    Social links are on the right side and be sure to reach out via email if there are any questions that you want to ask me.<br>
+                    Thank you!"  
+                </p>
             </div>
-        </center>
-           <footer class="footer">
-      <div class="footer-content">
-        <div class="footer-text">
-          <h3>Stay Connected!</h3>
-          <p>
-            "Welcome to my website page!,<br> Social links are on the right side and be sure to reach out via email if there are any questions that you want to ask me.<br> Thank you!"  
-          </p>
+
+            <div class="footer-social">
+                <h3>Available In These Social Apps!</h3>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/">f</a>
+                    <a href="https://www.youtube.com/">▶</a>
+                    <a href="https://www.x.com/">X</a>
+                </div>
+            </div>
         </div>
 
-        <div class="footer-social">
-          <h3>Available In These Social Apps!</h3>
-          <div class="social-links">
-            <a href="https://www.facebook.com/">f</a>
-            <a href="https://www.youtube.com/">▶</a>
-            <a href="https://www.x.com/">X</a>
-          </div>
+        <div class="footer-bottom">
+            <p><i>©2026 All rights Reserved | Designed by : Kiane Carlo S Bauto</i></p>
         </div>
-      </div>
+    </footer>
 
-      <div class="footer-bottom">
-        <p><i>©2026 All rights Reserved | Designed by : Kiane Carlo S Bauto</i></p>
-    </body>
+</body>
 </html>
